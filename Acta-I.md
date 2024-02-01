@@ -1,10 +1,11 @@
-# ACTA 1# 
+# ACTA 1
 
 _01/02/2024_
 
 ## Participantes
 * Pablo Rodríguez Alonso (UO289432)
 * Lara Fernández Méndez (UO276026)
+* Fernando Suárez Hevia (UO289324)
 
 ## Reparto de Trabajo
 Al ser la primera sesión no hemos tomado ninguna decisión.
