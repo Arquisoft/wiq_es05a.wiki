@@ -1,0 +1,19 @@
+# ACTA 1# 
+
+_01/02/2024_
+
+## Participantes
+* Pablo Rodríguez Alonso (UO289432)
+
+## Reparto de Trabajo
+Al ser la primera sesión no hemos tomado ninguna decisión.
+
+## Revisión de Estado de Tareas en Reuniones Anteriores
+No hubo ninguna revisión ya que era la primera sesión.
+
+## Decisiones Tomadas
+Esta primera sesión ha servido como toma de contacto entre los diferentes integrantes del equipo.
+
+
+
+
