@@ -4,6 +4,7 @@ _01/02/2024_
 
 ## Participantes
 * Pablo Rodríguez Alonso (UO289432)
+* Lara Fernández Méndez (UO276026)
 
 ## Reparto de Trabajo
 Al ser la primera sesión no hemos tomado ninguna decisión.
