@@ -9,7 +9,7 @@ _01/02/2024_
 * Fernando José González Sierra (UO277938)
 
 ## Reparto de Trabajo
-Al ser la primera sesión no hemos tomado ninguna decisión.
+Empezar a mirar como hacer el despliegue y hacer todos un commit de prueba.
 
 ## Revisión de Estado de Tareas en Reuniones Anteriores
 No hubo ninguna revisión ya que era la primera sesión.
