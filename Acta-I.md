@@ -1,4 +1,4 @@
-# ACTA 1
+# ACTA 1 ✔
 
 _01/02/2024_
 
@@ -6,6 +6,7 @@ _01/02/2024_
 * Pablo Rodríguez Alonso (UO289432)
 * Lara Fernández Méndez (UO276026)
 * Fernando Suárez Hevia (UO289324)
+* Fernando José González Sierra (UO277938)
 
 ## Reparto de Trabajo
 Al ser la primera sesión no hemos tomado ninguna decisión.
