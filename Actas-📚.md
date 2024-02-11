@@ -53,7 +53,7 @@ Hemos realizado una reunión telemática a través de Discord para continuar con
 Hemos revisado los puntos 1 y 2 de la documentación.
 
 ## Decisiones Tomadas
-
+Hemos decidido algunas de las tecnologías que vamos a usar en la aplicación; estas son: JavaScript, Firebase, Docker y React. Aunque están sujetas a cambios.
 
 
 
