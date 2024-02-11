@@ -36,3 +36,24 @@ No ha tenido lugar ninguna revisión ya que no hubo tareas.
 ## Decisiones Tomadas
 Se ha comenzado a utilizar el sistema de Issues para asignar las tareas a cada miembro.
 
+# ACTA 3 ✔
+
+_11/02/2024_
+
+## Participantes
+* Pablo Rodríguez Alonso (UO289432)
+* Lara Fernández Méndez (UO276026)
+* Fernando Suárez Hevia (UO289324)
+* Fernando José González Sierra (UO277938)
+
+## Reparto de Trabajo
+Hemos realizado una reunión telemática a través de Discord para continuar con el desarrollo de la documentación. Hemos hecho en conjunto los puntos 4 y parte del 11 y 12.
+
+## Revisión de Estado de Tareas en Reuniones Anteriores
+Hemos revisado los puntos 1 y 2 de la documentación.
+
+## Decisiones Tomadas
+
+
+
+
