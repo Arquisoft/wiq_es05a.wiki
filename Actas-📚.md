@@ -55,5 +55,24 @@ Hemos revisado los puntos 1 y 2 de la documentación.
 ## Decisiones Tomadas
 Hemos decidido algunas de las tecnologías que vamos a usar en la aplicación; estas son: JavaScript, Firebase, Docker y React. Aunque están sujetas a cambios.
 
+# ACTA 4 ✔
 
+_15/02/2024_
+
+## Participantes
+* Pablo Rodríguez Alonso (UO289432)
+* Lara Fernández Méndez (UO276026)
+* Fernando Suárez Hevia (UO289324)
+* Fernando José González Sierra (UO277938)
+
+## Reparto de Trabajo
+Hemos creado varias etiquetas y sus releases para empezar a desplegar la aplicación web y además hemos creado la máquina virtual usando los servicios de 
+Azure.
+
+## Revisión de Estado de Tareas en Reuniones Anteriores
+No hubo ninguna revisión ya que no hubo tareas.
+
+## Decisiones Tomadas
+Hemos decidido usar Azure para crear la máquina virtual para el despliegue de la aplicación web.
+Esta semana tenemos que mandar un correo a nuestro profesor para que consulte la documentación realizada.
 
