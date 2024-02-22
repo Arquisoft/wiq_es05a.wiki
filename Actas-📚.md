@@ -90,16 +90,16 @@ _22/02/2024_
 Hemos decidido repartirnos el trabajo para la próxima semana de la siguiente forma: 
 
 ### Rest & Wikidata
-Pablo y Fernando trabajarán durante los próximos días en el desarrollo de la generación de preguntas aleatorias.
+Pablo y Fernando trabajarán durante los próximos días en el desarrollo de la generación de preguntas aleatorias. El objetivo para antes de la siguiente reunión será obtener al menos una pregunta de la API Wikidata con su correspondiente respuesta correcta y otras tres incorrectas.
 
 ### WebApp
-Lara y Fernando José se encargarán de trabajar en el desarrollo de la vista principal del juego.
+Lara y Fernando José se encargarán de trabajar en el desarrollo de la vista principal del juego y el prototipo de las pantallas de menú y de juego.
 
-En la siguiente acta, actualizaremos lo que hemos hecho y decidiremos como continuar.
+En la siguiente acta, actualizaremos lo que hemos hecho y decidiremos como continuar, con principal intención de intercambiarnos el tema del trabajo, para así trabajar todos en un poco de todo.
 
 ## Revisión de Estado de Tareas en Reuniones Anteriores
 Hemos realizado una lista con todos los puntos críticos de la documentación entregada comentados por el profesor. Realizaremos una reunión extraordinaria
-para comentarlos y repartirnos las mejoras a realizar.
+para comentarlos y repartirnos las mejoras a realizar, así como los realizar los puntos que nos faltan por implementar.
 
 ## Decisiones Tomadas
 Hemos decidido repartirnos el trabajo en dos grupos, y en la próxima reunión revisaremos el trabajo realizado por cada grupo
