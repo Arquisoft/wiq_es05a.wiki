@@ -76,3 +76,28 @@ No hubo ninguna revisión ya que no hubo tareas.
 Hemos decidido usar Azure para crear la máquina virtual para el despliegue de la aplicación web.
 Esta semana tenemos que mandar un correo a nuestro profesor para que consulte la documentación realizada.
 
+# ACTA 5 ✔
+
+_22/02/2024_
+
+## Participantes
+* Pablo Rodríguez Alonso (UO289432)
+* Lara Fernández Méndez (UO276026)
+* Fernando Suárez Hevia (UO289324)
+* Fernando José González Sierra (UO277938)
+
+## Reparto de Trabajo
+Hemos decidido repartirnos el trabajo para la próxima semana de la siguiente forma: 
+
+### Rest y Wikidata
+Pablo y Fernando trabajarán durante los próximos días en el desarrollo de esta parte.
+
+### WebApp
+Lara y Fernando José se encargarán de trabajar en el desarrollo de este módulo.
+
+## Revisión de Estado de Tareas en Reuniones Anteriores
+El equipo realizará una reunión extraordinaria para revisar los puntos flojos de la documentación a mejorar.
+
+## Decisiones Tomadas
+Hemos decidido repartirnos el trabajo en dos grupos, y en la próxima reunión revisaremos el trabajo realizado por cada grupo
+por si fuese necesario reasignar las tareas o centrarnos más miembros del equipo en algún aspecto fundamental.
