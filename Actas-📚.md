@@ -89,11 +89,11 @@ _22/02/2024_
 ## Reparto de Trabajo
 Hemos decidido repartirnos el trabajo para la próxima semana de la siguiente forma: 
 
-### Rest y Wikidata
-Pablo y Fernando trabajarán durante los próximos días en el desarrollo de esta parte.
+### Rest & Wikidata
+Pablo y Fernando trabajarán durante los próximos días en el desarrollo de la generación de preguntas aleatorias.
 
 ### WebApp
-Lara y Fernando José se encargarán de trabajar en el desarrollo de este módulo.
+Lara y Fernando José se encargarán de trabajar en el desarrollo de la vista principal del juego.
 
 ## Revisión de Estado de Tareas en Reuniones Anteriores
 Hemos realizado una lista con todos los puntos críticos de la documentación entregada comentados por el profesor. Realizaremos una reunión extraordinaria
@@ -102,3 +102,4 @@ para comentarlos y repartirnos las mejoras a realizar.
 ## Decisiones Tomadas
 Hemos decidido repartirnos el trabajo en dos grupos, y en la próxima reunión revisaremos el trabajo realizado por cada grupo
 por si fuese necesario reasignar las tareas o centrarnos más miembros del equipo en algún aspecto fundamental de la aplicación.
+Además, hemos acordado realizar prototipos de todas las vistas que se vayan a desarrollar para la aplicación.
