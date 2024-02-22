@@ -67,7 +67,7 @@ _15/02/2024_
 
 ## Reparto de Trabajo
 Hemos creado varias etiquetas y sus releases para empezar a desplegar la aplicación web y además hemos creado la máquina virtual usando los servicios de 
-Azure.
+Azure. La URL para ver la aplicacion desplegada es: http://51.143.220.118:3000
 
 ## Revisión de Estado de Tareas en Reuniones Anteriores
 No hubo ninguna revisión ya que no hubo tareas.
