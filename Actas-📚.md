@@ -95,6 +95,8 @@ Pablo y Fernando trabajarán durante los próximos días en el desarrollo de la 
 ### WebApp
 Lara y Fernando José se encargarán de trabajar en el desarrollo de la vista principal del juego.
 
+En la siguiente acta, actualizaremos lo que hemos hecho y decidiremos como continuar.
+
 ## Revisión de Estado de Tareas en Reuniones Anteriores
 Hemos realizado una lista con todos los puntos críticos de la documentación entregada comentados por el profesor. Realizaremos una reunión extraordinaria
 para comentarlos y repartirnos las mejoras a realizar.
