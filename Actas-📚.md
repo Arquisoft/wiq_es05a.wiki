@@ -96,8 +96,9 @@ Pablo y Fernando trabajarán durante los próximos días en el desarrollo de est
 Lara y Fernando José se encargarán de trabajar en el desarrollo de este módulo.
 
 ## Revisión de Estado de Tareas en Reuniones Anteriores
-El equipo realizará una reunión extraordinaria para revisar los puntos flojos de la documentación a mejorar.
+Hemos realizado una lista con todos los puntos críticos de la documentación entregada comentados por el profesor. Realizaremos una reunión extraordinaria
+para comentarlos y repartirnos las mejoras a realizar.
 
 ## Decisiones Tomadas
 Hemos decidido repartirnos el trabajo en dos grupos, y en la próxima reunión revisaremos el trabajo realizado por cada grupo
-por si fuese necesario reasignar las tareas o centrarnos más miembros del equipo en algún aspecto fundamental.
+por si fuese necesario reasignar las tareas o centrarnos más miembros del equipo en algún aspecto fundamental de la aplicación.
