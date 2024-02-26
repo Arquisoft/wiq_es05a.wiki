@@ -105,3 +105,27 @@ para comentarlos y repartirnos las mejoras a realizar, así como los realizar lo
 Hemos decidido repartirnos el trabajo en dos grupos, y en la próxima reunión revisaremos el trabajo realizado por cada grupo
 por si fuese necesario reasignar las tareas o centrarnos más miembros del equipo en algún aspecto fundamental de la aplicación.
 Además, hemos acordado realizar prototipos de todas las vistas que se vayan a desarrollar para la aplicación.
+
+# ACTA 6 ✔
+
+_26/02/2024_
+
+## Participantes
+* Pablo Rodríguez Alonso (UO289432)
+* Lara Fernández Méndez (UO276026)
+* Fernando Suárez Hevia (UO289324)
+* Fernando José González Sierra (UO277938)
+
+Hemos hecho una reunión por Discord para organizarnos durante la semana.
+
+## Reparto de Trabajo
+Corregir los puntos de la documentación:
+Punto 2, 7, 12: Pablo
+Punto 3, 10: Fernando José
+Punto 5: Lara
+Punto 6, 11: Fernando
+
+## Revisión de Estado de Tareas en Reuniones Anteriores
+Hemos revisado los puntos de la documentación que los profesores nos habían dicho que había que corregir. Algunos puntos los hemos corregido en conjunto y el resto los hemos repartido.
+
+
