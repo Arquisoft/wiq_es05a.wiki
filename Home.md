@@ -1,4 +1,4 @@
-#Bienvenido a la wiki de wiq_es05a!
+*Bienvenido a la wiki de wiq_es05a!
 
 ## ¿Quiénes somos?
 
