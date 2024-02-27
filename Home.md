@@ -1,5 +1,5 @@
 # Bienvenido a la wiki de wiq_es05a!
-Revisa la [documentación](https://arquisoft.github.io/wiq_es5a/) para más información.
+Revisa la [documentación](https://arquisoft.github.io/wiq_es05a/) para más información.
 
 ## ¿Quiénes somos?
 
