@@ -128,4 +128,5 @@ Punto 6, 11: Fernando
 ## Revisión de Estado de Tareas en Reuniones Anteriores
 Hemos revisado los puntos de la documentación que los profesores nos habían dicho que había que corregir. Algunos puntos los hemos corregido en conjunto y el resto los hemos repartido.
 
-
+## Decisiones Tomadas
+Se ha decidido utilizar una BBDD relacional, MYSQL, puesto que la ventaja principal de las No Relacionadas, que es la flexibilidad, no es muy necesaria en el contexto de la aplicación.
