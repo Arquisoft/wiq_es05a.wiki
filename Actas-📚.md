@@ -130,3 +130,24 @@ Hemos revisado los puntos de la documentación que los profesores nos habían di
 
 ## Decisiones Tomadas
 Se ha decidido utilizar una BBDD relacional, MYSQL, puesto que la ventaja principal de las No Relacionadas, que es la flexibilidad, no es muy necesaria en el contexto de la aplicación.
+
+# ACTA 7 ✔
+
+_29/02/2024_
+
+## Participantes
+* Pablo Rodríguez Alonso (UO289432)
+* Lara Fernández Méndez (UO276026)
+* Fernando Suárez Hevia (UO289324)
+* Fernando José González Sierra (UO277938)
+
+## Reparto de Trabajo
+Fernando Suarez y Pablo revisarán y terminarán su parte correspondiente a la API Rest con Wikidata.
+Mientras, Lara y Jota seguirán con su trabajo en WebApp en las vistas de preguntas y logueo.
+Fernando Suarez y Pablo se unirán al resto de miembros para trabajar en el frontend del menú principal de la aplicación.
+
+## Revisión de Estado de Tareas en Reuniones Anteriores
+Hemos revisado que la API Rest de Wikidata funciona correctamente. Para ello iniciamos su contenedor e hicimos una petición.
+
+## Decisiones Tomadas
+Esta reunión no hemos tomado decisiones.
