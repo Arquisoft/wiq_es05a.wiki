@@ -151,3 +151,25 @@ Hemos revisado que la API Rest de Wikidata funciona correctamente. Para ello ini
 
 ## Decisiones Tomadas
 Esta reunión no hemos tomado decisiones.
+
+# ACTA 8 ✔
+
+_07/03/2024_
+
+## Participantes
+* Pablo Rodríguez Alonso (UO289432)
+* Lara Fernández Méndez (UO276026)
+* Fernando Suárez Hevia (UO289324)
+* Fernando José González Sierra (UO277938)
+
+## Reparto de Trabajo
+> Lara se encargará de arreglar el error de los botones de la pantalla del juego
+> Jota se encargará de arreglar los errores correspondientes del inicio de sesión/registro
+> Pablo se encargará de realizar el despliegue para la próxima entrega.
+> Fernando y Pablo se encargarán de comenzar con las pruebas de la aplicación y mejorar el diseño de la aplicación.
+
+## Revisión de Estado de Tareas en Reuniones Anteriores
+Hemos lanzado la aplicación en Docker y hemos descubierto una serie de bugs para corregir antes de la entrega de la próxima semana. 
+
+## Decisiones Tomadas
+Trabajar en la corrección de fallos de la aplicación y desplegar una nueva versión de la aplicación en nuestra máquina de Azure.
