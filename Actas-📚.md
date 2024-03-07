@@ -163,10 +163,10 @@ _07/03/2024_
 * Fernando José González Sierra (UO277938)
 
 ## Reparto de Trabajo
-* Lara se encargará de arreglar el error de los botones de la pantalla del juego.
-* Jota se encargará de arreglar los errores correspondientes del inicio de sesión/registro.
-* Pablo se encargará de realizar el despliegue para la próxima entrega.
-* Fernando y Pablo se encargarán de comenzar con las pruebas de la aplicación y mejorar el diseño de la aplicación.
+1. Lara se encargará de arreglar el error de los botones de la pantalla del juego.
+2. Jota se encargará de arreglar los errores correspondientes del inicio de sesión/registro.
+3. Pablo se encargará de realizar el despliegue para la próxima entrega.
+4. Fernando y Pablo se encargarán de comenzar con las pruebas de la aplicación y mejorar el diseño de la aplicación.
 
 ## Revisión de Estado de Tareas en Reuniones Anteriores
 Hemos lanzado la aplicación en Docker y hemos descubierto una serie de bugs para corregir antes de la entrega de la próxima semana. 
