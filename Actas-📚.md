@@ -173,3 +173,23 @@ Hemos lanzado la aplicación en Docker y hemos descubierto una serie de bugs par
 
 ## Decisiones Tomadas
 Trabajar en la corrección de fallos de la aplicación y desplegar una nueva versión de la aplicación en nuestra máquina de Azure.
+
+# ACTA 9 ✔
+
+_14/03/2024_
+
+## Participantes
+* Pablo Rodríguez Alonso (UO289432)
+* Lara Fernández Méndez (UO276026)
+* Fernando José González Sierra (UO277938)
+
+## Reparto de Trabajo
+1. Jota se encargará de remplazar Firebase por Users
+2. Fernando y Pablo se encargarán de realizar pruebas con la aplicación
+3. El miembro que primero este disponible se encargará de introducir el Gateway
+
+## Revisión de Estado de Tareas en Reuniones Anteriores
+Hemos tenido la revisión de la segunda entrega y tomado nota de todas las modificaciones a realizar en el proyecto. 
+
+## Decisiones Tomadas
+Reintroduciremos el Gateway y rechazamos el servicio Firebase.
