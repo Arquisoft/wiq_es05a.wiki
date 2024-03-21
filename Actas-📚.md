@@ -193,3 +193,26 @@ Hemos tenido la revisión de la segunda entrega y tomado nota de todas las modif
 
 ## Decisiones Tomadas
 Reintroduciremos el Gateway y rechazamos el servicio Firebase.
+
+# ACTA 10 ✔
+
+_121/03/2024_
+
+## Participantes
+* Pablo Rodríguez Alonso (UO289432)
+* Lara Fernández Méndez (UO276026)
+* Fernando José González Sierra (UO277938)
+
+## Reparto de Trabajo
+Aprovecharemos estas dos semanas antes de la próxima clase para realizar importantes avances en la aplicación:
+* Gestión de la sesión de usuario: Jota y Lara trabajarán en ello.
+* Questionservice: Pablo trabajará en la modificación de la API para tener múltiples tipos de preguntas
+* Documentación: Fernando terminará de corregir todos los errores de la documentación
+* Test: Fernando y Pablo comenzarán a realizar pruebas sobre la aplicación
+
+## Revisión de Estado de Tareas en Reuniones Anteriores
+Hemos probado a desplegar la aplicación con las modificaciones realizadas para introducir el Gateway y comprobado que la aplicación
+funciona como se esperaba.
+
+## Decisiones Tomadas
+En esta sesión no hemos tomado ninguna nueva decisión.
