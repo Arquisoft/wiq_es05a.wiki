@@ -196,7 +196,7 @@ Reintroduciremos el Gateway y rechazamos el servicio Firebase.
 
 # ACTA 10 ✔
 
-_121/03/2024_
+_21/03/2024_
 
 ## Participantes
 * Pablo Rodríguez Alonso (UO289432)
@@ -216,3 +216,22 @@ funciona como se esperaba.
 
 ## Decisiones Tomadas
 En esta sesión no hemos tomado ninguna nueva decisión.
+
+# ACTA 11 ✔
+
+_4/03/2024_
+
+## Participantes
+* Pablo Rodríguez Alonso (UO289432)
+* Lara Fernández Méndez (UO276026)
+* Fernando Suárez Hevia (UO289324)
+* Fernando José González Sierra (UO277938)
+
+## Reparto de Trabajo
+Esta última semana antes de la entrega trabajaremos en terminar los aspectos más relevantes de la implementación y realizar pruebas.
+
+## Revisión de Estado de Tareas en Reuniones Anteriores
+Se ha corregido el diagrama de despliegue tras comentarlo con el profesor.
+
+## Decisiones Tomadas
+Hemos llegado a la conclusión de invertir más tiempo para entregar la próxima semana la aplicación de la forma más completa que nos sea posible.
