@@ -235,3 +235,23 @@ Se ha corregido el diagrama de despliegue tras comentarlo con el profesor.
 
 ## Decisiones Tomadas
 Hemos llegado a la conclusión de invertir más tiempo para entregar la próxima semana la aplicación de la forma más completa que nos sea posible.
+
+# ACTA 12 ✔
+
+_11/03/2024_
+
+## Participantes
+* Pablo Rodríguez Alonso (UO289432)
+* Lara Fernández Méndez (UO276026)
+* Fernando Suárez Hevia (UO289324)
+* Fernando José González Sierra (UO277938)
+
+## Reparto de Trabajo
+Esta primera semana después de la entrega trabajaremos en ir cerrando tareas importantes, para ir limpiando tareas
+
+## Revisión de Estado de Tareas en Reuniones Anteriores
+Revisamos el despliegue y sigue como pendiente a arreglar
+
+## Decisiones Tomadas
+Hemos llegado a la conclusión de invertir más tiempo en las tareas o asuntos importantes para que funcione correctamente y después ya abordar aspectos menos importantes.
+
