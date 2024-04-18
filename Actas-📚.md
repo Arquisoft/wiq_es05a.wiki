@@ -255,3 +255,19 @@ Revisamos el despliegue y sigue como pendiente a arreglar
 ## Decisiones Tomadas
 Hemos llegado a la conclusión de invertir más tiempo en las tareas o asuntos importantes para que funcione correctamente y después ya abordar aspectos menos importantes.
 
+# ACTA 13 ✔
+
+_18/03/2024_
+
+## Participantes
+* Pablo Rodríguez Alonso (UO289432)
+* Fernando Suárez Hevia (UO289324)
+
+## Reparto de Trabajo
+Durante la sesión hemos continuado arreglando la documentación y arreglando el despliegue.
+
+## Revisión de Estado de Tareas en Reuniones Anteriores
+Revisamos el despliegue y la documentación.
+
+## Decisiones Tomadas
+Hemos encontrado los errores del despliegue y solucionaremos estos errores para conseguir el despliegue, terminaremos de corregir la documentación y seguir quemando tareas importantes.
