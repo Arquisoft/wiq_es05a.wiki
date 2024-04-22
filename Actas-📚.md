@@ -219,7 +219,7 @@ En esta sesión no hemos tomado ninguna nueva decisión.
 
 # ACTA 11 ✔
 
-_4/03/2024_
+_4/04/2024_
 
 ## Participantes
 * Pablo Rodríguez Alonso (UO289432)
@@ -238,7 +238,7 @@ Hemos llegado a la conclusión de invertir más tiempo para entregar la próxima
 
 # ACTA 12 ✔
 
-_11/03/2024_
+_11/04/2024_
 
 ## Participantes
 * Pablo Rodríguez Alonso (UO289432)
@@ -257,7 +257,7 @@ Hemos llegado a la conclusión de invertir más tiempo en las tareas o asuntos i
 
 # ACTA 13 ✔
 
-_18/03/2024_
+_18/04/2024_
 
 ## Participantes
 * Pablo Rodríguez Alonso (UO289432)
@@ -271,3 +271,26 @@ Revisamos el despliegue y la documentación.
 
 ## Decisiones Tomadas
 Hemos encontrado los errores del despliegue y solucionaremos estos errores para conseguir el despliegue, terminaremos de corregir la documentación y seguir quemando tareas importantes.
+
+# ACTA 14 ✔
+
+_22/03/2024_
+
+## Participantes
+* Pablo Rodríguez Alonso (UO289432)
+* Lara Fernández Méndez (UO276026)
+* Fernando Suárez Hevia (UO289324)
+* Fernando José González Sierra (UO277938)
+
+## Reparto de Trabajo
+Durante esta reunión extraordinaria hemos decidido repartirnos el trabajo de la siguiente manera:
+* Jota se encargará de arreglar el botón de Finalizar Partida para que el jugador pueda terminarla y volver al menú inicial.
+* Lara se encargará de añadir las validaciones en el servidor a la hora de registrarse para que no se pueda registrar dos veces con el mismo correo
+y que la contraseña sea suficientemente segura.
+* Pablo buscará nuevos tipos de preguntas para añadir al proyecto y hacer el juego más variado.
+
+## Revisión de Estado de Tareas en Reuniones Anteriores
+No hemos revisado nada.
+
+## Decisiones Tomadas
+Hemos decidido dejar hechas estas tareas antes de la reunión del jueves para trabajar hasta la revisión final en la monitorización y pruebas de carga.
