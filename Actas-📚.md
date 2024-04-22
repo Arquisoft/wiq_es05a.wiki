@@ -274,7 +274,7 @@ Hemos encontrado los errores del despliegue y solucionaremos estos errores para 
 
 # ACTA 14 ✔
 
-_22/03/2024_
+_22/04/2024_
 
 ## Participantes
 * Pablo Rodríguez Alonso (UO289432)
