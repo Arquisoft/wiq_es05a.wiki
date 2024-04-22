@@ -288,6 +288,7 @@ Durante esta reunión extraordinaria hemos decidido repartirnos el trabajo de la
 * Lara se encargará de añadir las validaciones en el servidor a la hora de registrarse para que no se pueda registrar dos veces con el mismo correo
 y que la contraseña sea suficientemente segura.
 * Pablo buscará nuevos tipos de preguntas para añadir al proyecto y hacer el juego más variado.
+* Fernando terminará de corregir la documentación en base a las mejoras propuestas por el profesor.
 
 ## Revisión de Estado de Tareas en Reuniones Anteriores
 No hemos revisado nada.
