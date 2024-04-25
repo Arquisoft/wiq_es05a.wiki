@@ -295,3 +295,22 @@ No hemos revisado nada.
 
 ## Decisiones Tomadas
 Hemos decidido dejar hechas estas tareas antes de la reunión del jueves para trabajar hasta la revisión final en la monitorización y pruebas de carga.
+
+# ACTA 15 ✔
+
+_25/04/2024_
+
+## Participantes
+* Pablo Rodríguez Alonso (UO289432)
+* Lara Fernández Méndez (UO276026)
+* Fernando Suárez Hevia (UO289324)
+* Fernando José González Sierra (UO277938)
+
+## Reparto de Trabajo
+Cada uno de los miembros terminará sus tareas pendientes y realizaremos en común las pruebas de carga y monitorización.
+
+## Revisión de Estado de Tareas en Reuniones Anteriores
+No hemos revisado nada.
+
+## Decisiones Tomadas
+No hemos decidido nada.
